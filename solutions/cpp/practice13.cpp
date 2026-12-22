@@ -1,6 +1,6 @@
-//Problem: Count Capital Letters in String
-//Source: 
-//Note: Solves the Count Capital Letters in String problem from practice4.py in the python solutions folder
+// Problem: Count Capital Letters in String
+// Source: 
+// Note: Solves the Count Capital Letters in String problem from practice4.py in the python solutions folder
 // Topic: strings
 /*
 Description: Given a string, count the number of capital letters (uppercase
